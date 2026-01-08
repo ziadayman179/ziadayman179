@@ -2,11 +2,6 @@
 
 **Backend Developer | .NET Engineer | Computer Science Student at Cairo University (2025)**  
 Giza, Egypt  
-📞 +20 106 295 4575  
-📧 ziadayman186@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/ziad-ayman-backend)  
-🔗 [GitHub](https://github.com/ziadayman179)
-
 ---
 
 ## 🚀 About Me
@@ -26,38 +21,6 @@ I enjoy solving complex backend problems, optimizing system performance, and bui
 - Enhanced performance of banking system modules integrated with MySQL.
 
 ---
-
-## 🧩 Projects & Achievements
-
-### 🔹 **Fixora – Web API (Graduation Project)**  
-🔗 [GitHub Repository](https://github.com/ziadayman179/Fixora)  
-- Developed a .NET Web MVC system integrated with SQL Server managing 500+ daily deliveries.  
-- Achieved **30% improvement** in delivery efficiency via route optimization logic.  
-- Built layered architecture (Controller → Service → Repository) with full DI.  
-- Implemented custom middleware, centralized logging, validation & exception handling.  
-- Added background services for asynchronous notifications and processing.
-
----
-
-### 🔹 **Truck Management – Web MVC**  
-🔗 [GitHub Repository](https://github.com/ziadayman179/MVC-Project)  
-- Built a truck operations system to track deliveries & optimize route planning.  
-- Added multi-language localization, dark mode & modern UI.  
-- Used EF Core for DB operations (CRUD, relationships, migrations).  
-- Implemented real-time delivery tracking & internal performance analytics.
-
----
-
-### 🔹 **ChatGPT Reviews Classification — ML Project**  
-🔗 [GitHub Repository](https://github.com/ziadayman179/ChatGPTReviewsClassification)  
-- Built sentiment analysis classifier for ChatGPT reviews (Positive vs Negative).  
-- Implemented **Simple RNN** and **LSTM** deep learning models.  
-- Used NLTK for tokenization, cleaning, stemming/lemmatization.  
-- Evaluated models using accuracy, precision, and recall via Scikit-learn.  
-- Compared RNN vs LSTM performance on real review datasets.
-
----
-
 ## 🎓 Education
 
 ### **Bachelor of Computer Science — Cairo University**  
